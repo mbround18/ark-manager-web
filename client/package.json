@@ -7,7 +7,7 @@
     "@tsconfig/svelte": "5.0.9",
     "@types/lodash": "4.17.28",
     "@yarnpkg/pnpify": "4.1.8",
-    "autoprefixer": "10.7.0",
+    "autoprefixer": "10.7.1",
     "postcss": "8.5.34",
     "postcss-import": "17.0.1",
     "prettier": "3.10.1",
