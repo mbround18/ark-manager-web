@@ -5,7 +5,7 @@
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "7.3.2",
     "@tsconfig/svelte": "5.0.9",
-    "@types/lodash": "4.17.27",
+    "@types/lodash": "4.17.28",
     "@yarnpkg/pnpify": "4.1.8",
     "autoprefixer": "10.7.0",
     "postcss": "8.5.34",
