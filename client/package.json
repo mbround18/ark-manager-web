@@ -3,7 +3,7 @@
   "type": "module",
   "packageManager": "yarn@4.19.0",
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tsconfig/svelte": "5.0.9",
     "@types/lodash": "4.17.28",
     "@yarnpkg/pnpify": "4.1.8",
