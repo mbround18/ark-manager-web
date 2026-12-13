@@ -27,20 +27,20 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           cache: "yarn"
           node-version: '26'
 
       - name: Setup | Rust | Nightly
-        uses: dtolnay/rust-toolchain@nightly
+        uses: dtolnay/rust-toolchain@433b34784f5b975f1a98afdfcd8723899f9db394 # nightly
         with:
           components: clippy, rustfmt
 
-      - uses: davidB/rust-cargo-make@v1
+      - uses: davidB/rust-cargo-make@eb4338cc4e8145107109b722ee749f23e61455f0 # v1
         name: Install Cargo Make
 
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         name: Cache Cargo Files
         with:
           path: |
@@ -51,7 +51,7 @@ jobs:
       - name: Build Release
         run: cargo make -p production release
 
-      - uses: vimtor/action-zip@v1
+      - uses: vimtor/action-zip@5f1c4aa587ea41db1110df6a99981dbe19cee310 # v1
         with:
           files: target/release/agent target/release/server
           dest: tmp/bundle.zip
