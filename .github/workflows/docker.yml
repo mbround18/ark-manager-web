@@ -34,11 +34,11 @@ jobs:
             image: mbround18/ark-manager-web
             dockerfile: ./Dockerfile
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
 
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: mbround18/paws/actions/paws-up@e3663a7c3812cf2b10400224c14145a2a004a0d9 # main
 
       - name: paws docker (${{ matrix.name }})
         env:
