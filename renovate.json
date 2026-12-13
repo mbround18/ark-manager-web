@@ -1,5 +1,6 @@
 {
   "extends": [
+    "github>mbround18/.github",
     "config:base"
   ]
 }
