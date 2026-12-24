@@ -38,7 +38,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: mbround18/paws/actions/paws-up@7f52b13b6de487beb47dd3ba00b9f52345d63203 # main
+      - uses: mbround18/paws/actions/paws-up@a924e7f5013b6ce6a592d39b55ca95384cd0f164 # main
 
       - name: paws docker (${{ matrix.name }})
         env:
