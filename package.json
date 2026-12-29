@@ -10,7 +10,7 @@
     "@auto-it/upload-assets": "11.3.6",
     "auto": "11.3.6",
     "concurrently": "10.1.0",
-    "nodemon": "3.1.14"
+    "nodemon": "3.1.15"
   },
   "scripts": {
     "client": "yarn workspace client",
